@@ -1,0 +1,15 @@
+Query: Who was the commander of Apollo 11?
+Answer: Answer:
+        Not Found
+        
+        Reason: 
+        The context does not mention who was the commander of Apollo 11. It only mentions that Neil Armstrong and Buzz Aldrin landed on the Moon, while Michael Collins remained in lunar orbit.
+Confidence: 50.47%
+Verification Status: Unsupported
+Reasoning: 
+Full Eval: Please provide your analysis of this answer based only on the context provided.
+
+Reasoning:
+The context does not mention who was the commander of Apollo 11. It provides information about the mission, including the names of the astronauts involved (Neil Armstrong, Buzz Aldrin, and Michael Collins), but it does not specify which astronaut commanded the mission.
+Status: Unsupported
+Evidence Notes: The answer is unsupported because there is no evidence in the provided context that suggests who was the commander of Apollo 11. The text only mentions the three astronauts' roles during the mission, without providing information about their command positions.

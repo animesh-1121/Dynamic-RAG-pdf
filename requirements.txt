@@ -1,0 +1,5 @@
+sentence-transformers
+gpt4all
+numpy
+pypdf
+scikit-learn
